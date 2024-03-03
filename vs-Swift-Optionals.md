@@ -1,12 +1,10 @@
-This module is inspired by [`Optional`](https://developer.apple.com/documentation/swift/optional) from the Swift programming language.
+This module is inspired by [`Optional`](https://developer.apple.com/documentation/swift/optional) from the Swift programming language. Swift examples are taken from here: https://developer.apple.com/documentation/swift/optional
 
 The following examples assume the `optional` package is being imported for [unqualified access](https://go.dev/ref/spec#Import_declarations) (also known as a "dot import").
 
 ```go
 import . "github.com/nicwaller/optional"
 ```
-
-Swift examples are taken from here: https://developer.apple.com/documentation/swift/optional
 
 ## Long Form Declaration
 
