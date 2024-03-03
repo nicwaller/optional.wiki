@@ -48,6 +48,22 @@ In Go:
 if noNumber.Nil() {
 ```
 
+## Nil Coalescing
+
+In Swift:
+
+```swift
+let defaultImagePath = "/images/default.png"
+let finalPath = myOptional ?? defaultImagePath
+```
+
+In Go:
+
+```go
+const defaultImagePath = "/images/default.png"
+finalPath := myOptional.Or(defaultImagePath)
+```
+
 ## Optional Binding
 
 In Swift:
@@ -84,19 +100,3 @@ if imagePaths["star"]?.hasSuffix(".png") == true {
 In Go:
 
 Optional chaining is not supported.
-
-## Nil Coalescing
-
-In Swift:
-
-```swift
-let defaultImagePath = "/images/default.png"
-let finalPath = myOptional ?? defaultImagePath
-```
-
-In Go:
-
-```go
-const defaultImagePath = "/images/default.png"
-finalPath := myOptional.Or(defaultImagePath)
-```
