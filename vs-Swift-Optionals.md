@@ -99,4 +99,16 @@ if imagePaths["star"]?.hasSuffix(".png") == true {
 
 In Go:
 
-Optional chaining is not supported.
+TBD
+
+## Unconditional Unwrapping
+
+In Swift:
+
+```swift
+let number = Int("42")!
+```
+
+In Go:
+
+The `optional` package does not allow for unconditional unwrapping. If you need that, just use pointers.
