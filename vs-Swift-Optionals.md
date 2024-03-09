@@ -97,7 +97,7 @@ if imagePaths["star"]?.hasSuffix(".png") == true {
 
 In Go:
 
-TBD
+⛔ Optional chaining does not seem to be possible in Go, because method functions cannot be genericized.
 
 ## Unconditional Unwrapping
 
