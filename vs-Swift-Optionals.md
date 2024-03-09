@@ -17,7 +17,7 @@ let longForm: Optional<Int> = Int("42")
 In Go:
 
 ```go
-var longForm = NewOptionalVal(42)
+var longForm = OptionalValue(42)
 ```
 
 ## Short Form Declaration
